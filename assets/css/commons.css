@@ -1,0 +1,130 @@
+.display-flex {
+  display: flex !important;
+}
+.display-inline-flexbox {
+  display: inline-flexbox;
+}
+.display-none {
+  display: -none;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.align-items-center {
+  align-items: center !important;
+}
+.flex-direction-column {
+  flex-direction: column;
+}
+.flex-direction-row {
+  flex-direction: row;
+}
+.flex-grow {
+  flex-grow: 1;
+}
+.flex-col {
+  display: flex;
+  -moz-flex-direction: column;
+  -o-flex-direction: column;
+  flex-direction: column;
+}
+/**tu dong co dan */
+.flex {
+  flex: 1;
+}
+.justify-space-between {
+  justify-content: space-between;
+}
+.justify-flex-start {
+  justify-content: flex-start;
+}
+.justify-flex-end {
+  justify-content: flex-end;
+}
+.align-items-flex-start {
+  align-items: flex-start;
+}
+.boder {
+  border: 5px;
+}
+.pos-relative {
+  position: relative;
+}
+.p-l-16 {
+  padding-left: 16px;
+}
+.m-r-24 {
+  margin-right: 24px;
+}
+.mr-3 {
+  margin-right: 1rem !important;
+}
+.m-r-10 {
+  margin-right: 10px;
+}
+.m-r-12 {
+  margin-right: 12px;
+}
+.m-r-20 {
+  margin-right: 20px;
+}
+.icon-text {
+  min-height: 24px;
+  padding: 4px 0;
+  font-size: 14px;
+}
+/* spacing helpers (tuỳ dùng) */
+.gap-8 {
+  gap: 8px;
+  display: flex;
+}
+.gap-12 {
+  gap: 12px;
+}
+.pointer {
+  cursor: pointer;
+}
+.flex-sb-m {
+  display: flex;
+  justify-content: space-between;
+  -ms-align-items: center;
+  align-items: center;
+}
+.flex-m {
+  display: flex;
+  -ms-align-items: center;
+  align-items: center;
+}
+.mx-3 {
+  margin-left: 1rem !important;
+  margin-right: 1rem !important; /* Thêm dòng này vào */
+}
+.mr-2 {
+  margin-right: 0.5rem !important;
+}
+.dx-widget {
+  display: block;
+  -ms-content-zooming: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: none;
+  -webkit-touch-callout: none;
+  padding: 0;
+  outline: 0;
+  print-color-adjust: exact;
+  color: #333;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Helvetica Neue", "Segoe UI", helvetica, verdana, sans-serif;
+  line-height: 1.35715;
+}
+.m-row {
+  margin: 8px 0px !important;
+  width: 100%;
+}
+/*Cach giua 2 input trong 1 dong*/
+.dup-row {
+  margin-right: 15px;
+}
+.fs-24 {
+  font-size: 24px !important;
+}

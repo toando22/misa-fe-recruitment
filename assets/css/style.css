@@ -1,0 +1,1023 @@
+/*root -- DDT*/
+:root {
+  /* MÀU SẮC CHỦ ĐẠO (MISA Style) */
+  --primary-color: #2680eb;
+  --primary-hover: #2680eb;
+
+  /* MÀU NỀN & VIỀN */
+  --bg-body: #f4f5f8;
+  --bg-white: #ffffff;
+  --border-color: #e0e0e0;
+  --border-focus: #2ca01c;
+
+  /* MÀU CHỮ (TEXT) */
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-placeholder: #999999;
+
+  /* KÍCH THƯỚC CƠ BẢN */
+  --header-height: 48px;
+  --sidebar-width: 233px;
+  --sidebar-item-active: #2680eb;
+  --sidebar-bg: #000102e8;
+}
+
+*,
+body,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 14px !important;
+  font-family: Inter, Helvetica, Arial, sans-serif !important;
+  overflow: hidden;
+}
+/* */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* Chặn scroll của trình duyệt */
+}
+
+/* Main Content*/
+/*Container */
+.container {
+  height: 100vh !important;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.content {
+  /* Chiếm toàn bộ phần còn lại sau khi trừ Header */
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  height: calc(100vh - 48px); /* Trừ đi Header 48px */
+}
+/*Main Content (Table) */
+.main-content {
+  flex: 1; /* Tự động chiếm hết chiều rộng còn lại */
+  height: 100%; /* Bắt buộc cao full */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #f4f5f8;
+  width: calc(100% - 220px);
+}
+
+/* Sidebar - Main-content-left */
+.content .sidebar {
+  width: var(--sidebar-width);
+  background-image: url("/assets/images/event-sidebar.86fc6daf7938e471.svg");
+  border-right: none;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100% auto;
+  background-color: #051529;
+  padding-top: 32px;
+  padding-bottom: 16px;
+}
+.sidebar-content {
+  font-family: Inter;
+}
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: Inter;
+  padding: 10px 16px;
+  color: var(--bg-white);
+  cursor: pointer;
+  color: #c5ccd5;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin: 12px;
+  margin-top: unset;
+  font-weight: 500;
+  position: relative;
+  font-size: 14px;
+}
+.item-content {
+  color: #c5ccd5;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin: 12px;
+  margin-top: unset;
+}
+.sidebar-item:hover {
+  background-color: var(--sidebar-item-active); /* Gom css hover trùng lặp */
+  padding: 8px 12px;
+  margin: 0px 12px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, transform 0.2s ease; /* Mượt mà trong 0.3s */
+}
+
+.sidebar-item .icon {
+  background-color: var(--bg-white);
+}
+
+/* Header */
+.container .header {
+  height: var(--header-height);
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+}
+.header-wrap {
+  display: flex;
+  height: 48px;
+  width: 100%; /* Bắt buộc thêm dòng này để khung dãn hết màn hình */
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  color: #1e2633;
+  background: #ffffff;
+  padding-right: 14px;
+}
+.header-style {
+  width: 40px;
+  height: 48px;
+}
+.header-left {
+  display: flex;
+  align-items: center; /* Căn giữa dọc logo và ô tìm kiếm */
+  max-width: 650px; /* Chuẩn mẫu */
+  width: auto;
+  height: 100%;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Đảm bảo nội dung dồn về đuôi */
+  height: 100%;
+}
+.event-noel {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  background-image: url("/assets/images/navbar-bg-noel.ff04816e6511986f.svg");
+  background-position: left center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-left: 16px;
+}
+.switch-app {
+  z-index: 3;
+}
+
+.header-title {
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-left: 16px;
+}
+.title-name {
+  color: #1f1f1f;
+  font-size: 18px !important;
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-left: -12px;
+  margin-right: 24px; /* Khoảng cách với ô tìm kiếm */
+}
+.header-logo-container {
+  height: 48px;
+  max-height: 48px;
+  overflow: hidden;
+  margin-left: 24px;
+  margin-right: 10px;
+}
+.icon-recuiment {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.icon-logo-bg {
+  background-image: url("/assets/images/event-header.8a0adb3bd0c107ff.svg");
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 48px;
+  width: 103px;
+  position: absolute;
+  bottom: 0px;
+  z-index: 2;
+  margin-left: -9px;
+}
+.dx-texteditor-container {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+/*Layout border*/
+.header-search-container {
+  width: 365px; /* Theo element.style */
+  height: 32px; /* Theo element.style */
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px; /* Bo góc nhẹ */
+  box-sizing: border-box;
+  overflow: hidden; /* Ẩn phần thừa */
+}
+
+/* INPUT */
+.header-search-input {
+  width: 100%;
+  height: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent;
+
+  font-family: Inter, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px !important;
+
+  /* Padding chuẩn để không đè icon */
+  padding-left: 32px !important; /* Chừa chỗ cho icon */
+  padding-right: 16px !important;
+  padding-top: 1px !important;
+  padding-bottom: 1px !important;
+
+  min-height: 32px; /* Theo min-height: 32px */
+  box-sizing: border-box;
+}
+
+/* Placeholder */
+.header-search-input::placeholder {
+  color: #999 !important;
+  opacity: 1;
+}
+
+/*Edit container*/
+.dx-texteditor-container {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.dx-texteditor-input-container {
+  display: flex;
+  flex-grow: 1;
+  position: relative;
+  align-items: center; /* Đổi baseline thành center cho dễ căn giữa dọc */
+  width: 100%;
+}
+
+/* Icon Search for Input Search */
+.dx-icon-search {
+  /* Vị trí tuyệt đối */
+  position: absolute;
+  top: 50%;
+  transform: translateY(
+    -50%
+  ); /* Kỹ thuật căn giữa: 1/2 chiều cao icon (34/2) */
+  left: 0;
+
+  /* Kích thước */
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  margin-top: 0 !important; /* Xóa margin cũ gây lệch */
+
+  /* Style */
+  color: #999;
+  text-align: center;
+  pointer-events: none; /* Để click xuyên qua icon vào input */
+  z-index: 10;
+
+  /* Vì bạn không có font DXIcons, ta dùng ảnh SVG nền thay thế */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23999'%3E%3Cpath d='M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px; /* Theo thông số background-size: 18px 18px */
+}
+/*END INPUT*/
+/*HEADER RIGHT*/
+.header-recruit-site {
+  min-width: 153px;
+}
+.notification-new {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: transparent;
+  margin-right: 12px;
+}
+.header-cart {
+  position: relative;
+  height: 20px;
+  aspect-ratio: 1 / 1;
+  background: #fff;
+}
+.icon-nav-cart-notice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(50%, -50%);
+  height: 16px;
+  aspect-ratio: 1 / 1;
+  background-color: red;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+}
+.apui-user-controlpanel-item {
+  width: 32px;
+  height: 32px;
+  margin-right: 12px !important;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+.apui-tooltip-trigger {
+  position: relative;
+  overflow: unset;
+}
+.misa-messbox-message-trigger {
+  position: relative;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.icon-nav-bell-notive {
+  background-color: #ff2929;
+  color: #fff;
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  padding: 0 7px;
+  border-radius: 24px;
+  height: 16px;
+  line-height: 16px;
+  font-size: 10px;
+  -webkit-user-select: none;
+  user-select: none;
+  font-weight: 700;
+  display: block;
+}
+.header-user-profile {
+  border-radius: 50%;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  border: none;
+}
+.user-avatar {
+  width: 100%;
+  height: 100%;
+  max-width: 32px;
+  max-height: 32px;
+}
+
+/*Image-avatar*/
+img {
+  vertical-align: middle;
+  border-style: none;
+}
+/*END HEADER RIGHT*/
+/*MAIN-CONTENT (CONTENT-RIGHT)*/
+/* Page Content - DDT */
+.page-content {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px 0 24px;
+}
+
+.page-content-left {
+  font-size: 20px !important;
+  font-weight: 700;
+  padding-top: 8px;
+  padding-bottom: 4px;
+  align-items: center;
+}
+.search-grid {
+  margin-right: 16px;
+  width: 300px;
+  /* Căn chỉnh flex */
+  display: flex;
+  align-items: center; /* Căn giữa dọc */
+  padding: 0 8px; /* Khoảng cách lề trong */
+}
+.dx-texteditor-buttons-container {
+  display: flex;
+  width: auto;
+  flex-grow: 0;
+  flex-basis: content;
+  align-items: center;
+}
+.dx-texteditor-container {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+.page-content-right {
+  display: flex;
+}
+
+/* Nút Thêm Ứng Viên (Split Button) */
+.btn-add {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 4px;
+  height: 36px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color 0.2s;
+}
+
+.btn-add {
+  background-color: var(--primary-hover);
+}
+
+.btn-add-main {
+  display: flex;
+  align-items: center;
+  padding: 0 12px 0 16px;
+  gap: 8px;
+  height: 100%;
+}
+
+.title-add {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.btn-add-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 100%;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-add .icon {
+  background-color: #fff !important;
+}
+
+/* =========================================
+   6. TABLE AREA (KHUNG BẢNG DỮ LIỆU)
+   ========================================= */
+.center {
+  height: 100%;
+  border-radius: 3px;
+}
+.main-content-list {
+  height: 100%;
+  overflow: hidden;
+}
+.table-content {
+  width: 100%;
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Ngăn scroll thừa */
+}
+.table-content-wrapper {
+  flex: 1; /* Quan trọng: Giãn ra để chứa bảng */
+  display: flex;
+  height: 100%;
+  width: 100%;
+  min-height: 0; /* Fix lỗi Firefox */
+}
+.candidate-wrapper-content {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 4px;
+
+  /* Flexbox dọc: Toolbar - Table - Footer */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Bắt buộc */
+}
+/* Toolbar trên bảng (Search & Icons) */
+.toolbar-grid {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.toolbar-grid-container {
+  color: #212121;
+  padding: 16px 24px;
+  min-height: 64px;
+  white-space: nowrap;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  padding: 16px 16px;
+  flex-shrink: 0; /* Đảm bảo toolbar không bị co lại */
+}
+.toolbar-grid-default {
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+/*search table */
+.search-on-tab-can {
+  height: 36px;
+  width: 303px !important;
+  border: 1px solid #e0e6ec;
+}
+.table-top-left {
+  width: 300px;
+  border-radius: 4px;
+}
+.table-top {
+  flex-shrink: 0; /* Toolbar không bị co */
+}
+.min-width-0 {
+  min-width: 0 !important;
+}
+.bg-white {
+  background-color: #fff;
+}
+.toolbar-grid-container {
+  padding: 16px 16px;
+}
+.search {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+.search-icon {
+  display: flex;
+  width: auto;
+  flex-grow: 0;
+  flex-basis: content;
+  align-items: center;
+}
+.dx-texteditor-input-container {
+  display: flex;
+  flex-grow: 1;
+  position: relative;
+  align-items: baseline;
+}
+.search-icon .icon-sb-start {
+  position: absolute;
+  top: 0; /* Hoặc giá trị khác để canh chỉnh */
+  left: 0;
+  color: white; /* Màu icon đè */
+  border-radius: 50%; /* Làm tròn nếu cần */
+  padding: 2px;
+}
+
+.icons {
+  display: inline-flex;
+  border-radius: 4px;
+  border: 4px;
+}
+
+.btn-square {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e0e6ec;
+  border-radius: 4px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 8px;
+  margin: 0px 8px 0px 0px;
+}
+
+.btn-square:hover {
+  background-color: #9cc2f0;
+  border-color: var(--primary-color);
+}
+
+/* Input Search trong bảng */
+.search {
+  height: 32px;
+  width: 240px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+}
+
+.search:hover {
+  border-color: var(--primary-color);
+}
+
+/* TABLE */
+.table-wrapper {
+  /* Bắt buộc: flex: 1 để chiếm hết khoảng trống giữa Toolbar và Footer */
+  flex: 1 1 0 auto !important;
+  /* Bắt buộc: overflow: auto để sinh thanh cuộn TẠI ĐÂY, không phải cuộn cả trang */
+  overflow: auto !important;
+  width: 100% !important;
+  background-color: #fff;
+  /* Fix lỗi hiển thị trên một số trình duyệt */
+  min-height: 0;
+  position: relative;
+}
+/* 2. CỐ ĐỊNH TIÊU ĐỀ (STICKY HEADER) */
+/* Cần set riêng cho TH để dính chặt */
+.table-wrapper table thead th {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 99 !important; /* Luôn nổi lên trên */
+  background-color: #f5f5f5 !important; /* Màu nền bắt buộc để che nội dung */
+  height: 48px;
+  /* Box-shadow tạo viền dưới khi cuộn (đẹp hơn border) */
+  box-shadow: 0 1px 0 #c7c7c7;
+  /* Giữ nguyên các style cũ của bạn */
+  padding: 0 16px;
+  text-align: left;
+  white-space: nowrap;
+  border-right: 1px solid #e0e0e0;
+}
+table {
+  width: 100%;
+  border-collapse: separate; /* Bắt buộc để sticky hoạt động */
+  border-spacing: 0;
+}
+
+/* CỐ ĐỊNH HEADER (STICKY) - Đã gộp lại làm 1 */
+thead th {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 10 !important;
+  background-color: #f5f5f5 !important;
+  height: 48px;
+  padding: 0 16px;
+  text-align: left;
+  white-space: nowrap;
+
+  /* Viền và bóng */
+  border-bottom: 1px solid #c7c7c7;
+  border-right: 1px solid #e0e0e0;
+  box-shadow: 0 1px 0 #c7c7c7;
+}
+
+tbody td {
+  height: 44px;
+  padding: 0 16px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e0e0e0;
+  border-right: 1px solid #f0f0f0;
+}
+
+tbody tr:hover td {
+  background-color: #e5f3ff;
+  cursor: pointer;
+}
+
+/* Toolbar - Giữ nguyên không cho co lại */
+.table-top {
+  flex-shrink: 0 !important;
+}
+
+/* TABLE-FOOTER*/
+.table-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #f5f5f5;
+  border-top: 1px solid #e0e0e0;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  height: 56px; /* Chiều cao chuẩn */
+  box-sizing: border-box;
+
+  /* CỐ ĐỊNH LAYOUT: Không cho footer bị méo */
+  flex-shrink: 0 !important;
+  position: relative !important;
+  z-index: 20;
+}
+
+/* Phần chữ bên trái: Tổng số bản ghi */
+.table-bottom-left .text-total {
+  font-size: 13px;
+  color: #111;
+}
+
+.table-bottom-left .total-number {
+  font-weight: 700;
+}
+
+/* Phần chức năng bên phải */
+.table-bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Khoảng cách giữa các thành phần */
+}
+
+.per-page-label {
+  color: #666; /* Màu chữ phụ */
+}
+
+/* Ô chọn số bản ghi (Dropdown) */
+.per-page-select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  height: 32px;
+  width: 70px; /* Độ rộng chuẩn */
+  padding: 0 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.per-page-select:hover {
+  border-color: var(--primary-color, #2680eb);
+}
+
+.page-range {
+  font-weight: 700;
+  color: #111;
+}
+
+/* Các nút điều hướng (< >) */
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 8px;
+}
+
+.icon-btn {
+  font-size: 18px;
+  color: #666;
+  cursor: pointer;
+  user-select: none;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.icon-btn:hover {
+  color: #111;
+  background-color: #e0e0e0;
+}
+
+/* Class cho icon mũi tên trong dropdown */
+.icon-sb-down {
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 16px;
+  height: 16px;
+  /* Nếu bạn dùng font icon hoặc background image thì giữ nguyên class cũ của bạn */
+}
+/*POPUP*/
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-box {
+  background-color: #fff;
+  width: 560px;
+  max-width: 695.4 px;
+  height: auto;
+  max-height: 695.4px;
+  min-height: 0px;
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  margin: 24px 16px 0 24px;
+}
+
+.modal-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.modal-body {
+  padding: 24px;
+  overflow-y: auto;
+}
+/*Modal footer: Btn Cancel and Save*/
+.modal-footer {
+  width: 100% !important;
+  height: 56px !important;
+  padding: 9px 24px !important;
+  border-top: 1px solid #dddde4;
+  background-color: #f1f2f5 !important;
+  flex-shrink: 0;
+  /* THÊM MỚI: Dùng Flexbox để căn chỉnh */
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: flex-end; /* Đẩy toàn bộ nội dung sang phải */
+}
+.float-right {
+  display: flex; /* Bắt buộc phải có flex thì gap mới chạy */
+  gap: 8px;
+}
+.btn {
+  height: 36px !important;
+  font-size: 14px !important;
+  padding: 0px 16px;
+  border-radius: 5px;
+  min-width: 72px;
+  border: 1px solid;
+  display: inline-block;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.btn-close {
+  color: #1e2633;
+  border: none;
+  background-color: unset;
+  padding: 0px;
+}
+.btn-primary {
+  color: #fff;
+  background-color: #2680eb !important;
+  border-color: #2680eb !important;
+}
+/* Upload Section File */
+.upload-section {
+  border: 1px dashed #e0e0e0;
+  background-color: #f9f9f9;
+  padding: 32px;
+  text-align: center;
+  border-radius: 4px;
+  margin-bottom: 24px;
+}
+/* Upload Section Image */
+.upload-section-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50% !important;
+  object-fit: cover;
+  border: 1px dashed #e0e0e0;
+}
+.custom-center {
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.upload-image span {
+  z-index: 1000000;
+  color: #b2b2b2;
+  font-size: 13px;
+}
+.avatar {
+  width: 63px;
+  height: 63px;
+  border-radius: 50%;
+  margin-right: 16px;
+  margin-top: 3px;
+  position: relative;
+}
+.upload-note {
+  font-size: 12px;
+  color: #666;
+}
+.upload-text {
+  color: #2970f6;
+}
+.form-right .upload-image {
+  padding: 15px 0px 0px;
+}
+
+/* Form Layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.form-area {
+  height: 98.4px;
+}
+
+/* Form Controls */
+label {
+  font-weight: 500;
+  font-size: 14px;
+}
+.required {
+  color: red;
+}
+
+.form-control {
+  height: 36px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0 12px;
+  outline: none;
+}
+.form-control:focus {
+  border-color: var(--primary-color);
+}
+
+.input-group-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.input-group-row .form-control {
+  flex: 1;
+}
+
+.btn-square-icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-square-icon:hover {
+  background-color: #f5f5f5;
+  border-color: var(--primary-color);
+}
+.btn-secondary:hover {
+  background-color: #d0d0d0;
+}
+
+.add-education {
+  color: #2680eb;
+}
+.add-education .icon {
+  background-color: #2680eb;
+}

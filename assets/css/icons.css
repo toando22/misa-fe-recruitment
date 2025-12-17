@@ -1,0 +1,217 @@
+.icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-image: url("../icons/ICON.svg");
+  mask-repeat: no-repeat;
+  background-color: #1a1717;
+}
+
+.icon-defaul {
+  background: url("../icons/ICON.svg") no-repeat;
+  width: 20px;
+  height: 20px;
+}
+.icon-sb-recruiment {
+  width: 24px;
+  height: 24px;
+  mask-position: -94px -113px;
+}
+.icon-recuiment {
+  /* --- THÊM 3 DÒNG NÀY --- */
+  width: 32px;
+  height: 32px;
+  margin-top: 8px;
+  background-size: contain; /* Quan trọng nhất: Ép ảnh co lại vừa khung, không bị méo */
+  background-repeat: no-repeat; /* Đảm bảo ảnh không bị lặp lại nếu khung to hơn ảnh */
+  background-position: center; /* Căn ảnh ra chính giữa khung */
+  background-image: url("/assets/icons/logo-recruitment-new.d56a0096f9a2229b.svg");
+}
+
+.icon-sb-candidate {
+  width: 24px;
+  height: 24px;
+  mask-position: -24px -112px;
+}
+.icon-sb-calendar {
+  width: 24px;
+  height: 24px;
+  mask-position: -144px -113px;
+}
+.icon-sb-cadidate-talen {
+  width: 24px;
+  height: 24px;
+  mask-position: 0px -112px;
+}
+.icon-sb-recruiment-campaign {
+  width: 24px;
+  height: 24px;
+  mask-position: -73px -633px;
+}
+.icon-sb-task-active {
+  width: 24px;
+  height: 24px;
+  mask-position: -336px -113px;
+}
+.icon-sb-email-ai-marketing {
+  width: 24px;
+  height: 24px;
+  mask-position: -160px -248px;
+}
+.icon-sb-chatbox-active {
+  width: 24px;
+  height: 24px;
+  mask-position: -72px -845px;
+}
+.icon-sb-report {
+  width: 24px;
+  height: 24px;
+  mask-position: -72px -113px;
+}
+.icon-sb-setting {
+  width: 24px;
+  height: 24px;
+  mask-position: 0px -136px;
+}
+.icon-sb-other {
+  width: 24px;
+  height: 24px;
+  mask-position: -359px -614px;
+}
+.icon-sb-small {
+  width: 24px;
+  height: 24px;
+  mask-position: -60px -696px;
+}
+.icon-sb-add {
+  mask-position: -369px -705px;
+  width: 14px;
+  height: 14px;
+}
+.icon-sb-down {
+  mask-position: -35px -807px;
+  width: 13px;
+  height: 7px;
+}
+.icon-sb-aisearch {
+  width: 24px;
+  height: 24px;
+  background-image: url("/assets/icons/ai-search-candidate.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.icon-sb-start {
+  width: 24px;
+  height: 24px;
+  background-image: url("/assets/icons/ai-search-candidate-start.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.icon-sb-filter {
+  width: 24px;
+  height: 24px;
+  mask-position: -40px -656px;
+  background-color: #7a8188;
+}
+.icon-sb-export {
+  width: 24px;
+  height: 24px;
+  mask-position: -60px -656px;
+  background-color: #7a8188;
+}
+.icon-sb-history {
+  width: 24px;
+  height: 24px;
+  mask-position: 0 -844px;
+  background-color: #7a8188;
+}
+.icon-sb-setting_temporary {
+  width: 24px;
+  height: 24px;
+  mask-position: 0px -136px;
+  background-color: #7a8188;
+}
+.icon-white {
+  background-color: #ffffff;
+}
+.icon-search-basic {
+  width: 17px;
+  height: 16px;
+  mask-position: -1px -658px;
+  background-color: #7a8188;
+  margin-left: 8px;
+}
+.icon-nav-globe {
+  width: 20px;
+  height: 21px;
+  mask-position: 0px -608px;
+  background-color: #7a8188;
+}
+.icon-nav-megaphone {
+  width: 24px;
+  height: 24px;
+  background-image: url("/assets/icons/icon-notification-version.d5e3dc604036ed5b.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.icon-nav-cart {
+  height: 20px;
+  aspect-ratio: 1 / 1;
+  background-image: url("/assets/icons/cs-icon-store.svg");
+  background-size: 20px 20px;
+  cursor: pointer;
+}
+
+.icon-nav-user-add {
+  background-image: url("/assets/icons/icon-add.svg");
+  position: relative;
+}
+.icon-nav-chat {
+  background-image: url("/assets/icons/icon-chat.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 24px;
+}
+.icon-nav-bell {
+  background-image: url("/assets/icons/icon-bell.svg");
+  position: relative;
+}
+.icon-nav-help {
+  mask-position: -74px -610px;
+  width: 20px;
+  height: 20px;
+}
+.icon-nav-more {
+  mask-position: -50px -610px;
+  width: 20px;
+  height: 20px;
+}
+.icon-nav-idea {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+  background-image: url("/assets/icons/icon-idea.svg");
+}
+.icon-sb-close {
+  mask-position: -76px -141px;
+  width: 15px;
+  height: 14px;
+}
+.icon-sb-threepoint {
+  mask-position: -259px -23px;
+  width: 10px;
+  height: 2px;
+}
+.icon-switch-app {
+  width: 24px;
+  height: 24px;
+  background-image: url("/assets/icons/icon-swich-app-white.248ca01677e3e31a.svg");
+  min-width: 24px;
+}
