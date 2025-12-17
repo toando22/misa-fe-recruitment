@@ -743,23 +743,56 @@ tbody tr:hover td {
 
 /* Ô chọn số bản ghi (Dropdown) */
 .per-page-select {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: #ffffff;
-  border: 1px solid #d0d0d0;
-  border-radius: 4px;
-  height: 32px;
-  width: 70px; /* Độ rộng chuẩn */
-  padding: 0 8px;
+  position: relative;
+  user-select: none; /* Không cho bôi đen chữ */
+  /* Các thuộc tính cũ của bạn giữ nguyên (height, border...) */
   cursor: pointer;
-  transition: border-color 0.2s;
+}
+/* Menu Dropdown (Ẩn mặc định) */
+.per-page-options {
+  display: none;
+  position: absolute;
+  bottom: 100%; /* Hiện lên trên */
+  right: 0;
+
+  min-width: 100px; /* Đảm bảo menu không bị bé quá */
+  width: max-content; /* Tự động dãn theo nội dung số 100 */
+
+  background-color: #fff;
+  border: 1px solid #d0d0d0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  padding: 4px 0;
+  margin-bottom: 4px;
+
+  z-index: 9999; /* QUAN TRỌNG: Tăng lên thật cao để không bị bảng che mất */
+}
+/* Khi có class .show thì hiện lên */
+.per-page-options.show {
+  display: block;
 }
 
-.per-page-select:hover {
-  border-color: var(--primary-color, #2680eb);
+/* Từng dòng tùy chọn */
+.option-item {
+  padding: 8px 16px;
+  font-size: 13px;
+  color: #111;
+  cursor: pointer;
+  text-align: left;
 }
 
+/* Hover vào dòng nào thì sáng dòng đó */
+.option-item:hover {
+  background-color: #e5f3ff; /* Màu xanh nhạt MISA */
+  color: #2680eb;
+}
+
+/* Dòng đang được chọn */
+.option-item.selected {
+  background-color: #2680eb;
+  color: #fff;
+  pointer-events: none; /* Không cho click lại */
+}
 .page-range {
   font-weight: 700;
   color: #111;
